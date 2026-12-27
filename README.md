@@ -2,7 +2,7 @@
 
 Biomedical Engineering at the University of Hong Kong
 
-I work with EEG signals and computational models. One question connects my projects. When a result changes, how much comes from the signal, and how much comes from the way we process it?
+I work with EEG signals and computational models. 
 
 ## Selected work
 
